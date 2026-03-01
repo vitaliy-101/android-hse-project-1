@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Education</string>
+    <string name="browser_not_found">На устройстве не найден браузер</string>
+</resources>
